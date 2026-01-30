@@ -1,0 +1,60 @@
+cmake:
+  application:
+    configuration-dir: '/home/mkim/zephyrproject/apps/gimbal'
+    source-dir: '/home/mkim/zephyrproject/apps/gimbal'
+  board:
+    name: 'nucleo_f446re'
+    path:
+     - '/home/mkim/zephyrproject/zephyr/boards/st/nucleo_f446re'
+    qualifiers: 'stm32f446xx'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/mkim/zephyrproject/zephyr/dts/bindings'
+    files:
+     - '/home/mkim/zephyrproject/zephyr/boards/st/nucleo_f446re/nucleo_f446re.dts'
+    include-dirs:
+     - '/home/mkim/zephyrproject/modules/hal/ambiq/dts'
+     - '/home/mkim/zephyrproject/modules/hal/atmel/include'
+     - '/home/mkim/zephyrproject/modules/hal/bouffalolab/include'
+     - '/home/mkim/zephyrproject/modules/hal/bouffalolab/include/zephyr'
+     - '/home/mkim/zephyrproject/modules/hal/gigadevice/include'
+     - '/home/mkim/zephyrproject/modules/hal/microchip/include'
+     - '/home/mkim/zephyrproject/modules/hal/microchip/dts'
+     - '/home/mkim/zephyrproject/modules/hal/nuvoton/dts'
+     - '/home/mkim/zephyrproject/modules/hal/nxp/dts'
+     - '/home/mkim/zephyrproject/modules/hal/stm32/dts'
+     - '/home/mkim/zephyrproject/modules/hal/ti/dts'
+     - '/home/mkim/zephyrproject/apps/gimbal/include'
+     - '/home/mkim/zephyrproject/apps/gimbal/dts'
+     - '/home/mkim/zephyrproject/zephyr/include'
+     - '/home/mkim/zephyrproject/zephyr/include/zephyr'
+     - '/home/mkim/zephyrproject/zephyr/dts/common'
+     - '/home/mkim/zephyrproject/zephyr/dts/vendor'
+     - '/home/mkim/zephyrproject/zephyr/dts/rx'
+     - '/home/mkim/zephyrproject/zephyr/dts/x86'
+     - '/home/mkim/zephyrproject/zephyr/dts/xtensa'
+     - '/home/mkim/zephyrproject/zephyr/dts/sparc'
+     - '/home/mkim/zephyrproject/zephyr/dts/riscv'
+     - '/home/mkim/zephyrproject/zephyr/dts/posix'
+     - '/home/mkim/zephyrproject/zephyr/dts/arm64'
+     - '/home/mkim/zephyrproject/zephyr/dts/arm'
+     - '/home/mkim/zephyrproject/zephyr/dts/arc'
+     - '/home/mkim/zephyrproject/zephyr/dts'
+  kconfig:
+    files:
+     - '/home/mkim/zephyrproject/zephyr/boards/st/nucleo_f446re/nucleo_f446re_defconfig'
+     - '/home/mkim/zephyrproject/apps/gimbal/prj.conf'
+    user-files:
+     - '/home/mkim/zephyrproject/apps/gimbal/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/mkim/zephyr-sdk-0.17.4'
+  zephyr:
+    version: '4.3.99'
+    zephyr-base: '/home/mkim/zephyrproject/zephyr'
+version: '0.1.0'
+west:
+  command: '/home/mkim/zephyrproject/.venv/bin/west build -b nucleo_f446re /home/mkim/zephyrproject/apps/gimbal -p always'
+  topdir: '/home/mkim/zephyrproject'
+  version: '1.5.0'

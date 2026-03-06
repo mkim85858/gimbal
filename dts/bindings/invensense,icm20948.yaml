@@ -1,0 +1,19 @@
+# dts/bindings/invensense,icm20948.yaml
+
+description: |
+  Invensense ICM20948 9-axis IMU sensor. This binding 
+  defines the properties required for the custom SPI driver.
+
+compatible: "invensense,icm20948"
+
+# This tells Zephyr to include standard SPI properties (like spi-max-frequency)
+include: [sensor-device.yaml, spi-device.yaml]
+
+properties:
+  int-gpios:
+    type: phandle-array
+    required: true
+    description: |
+      Interrupt pin (INT) from ICM-20948. The ICM-20948 asserts this pin
+      active-high by default when a new sample is ready. Connect to a
+      GPIO input on the MCU configured for rising-edge detection.
